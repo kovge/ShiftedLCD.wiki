@@ -16,9 +16,8 @@ This librarly basicly "compatible" with the original fork in 1 LCD envirolment i
 
 This is SPI only library, parallel and other buses (I2C or 1Wire, etc) are not supported.
 
-Download ZIP file from here to Import to Arduino IDE:
 
-https://github.com/kovge/ShiftedLCD/archive/master.zip
+## [Install](https://github.com/kovge/ShiftedLCD/wiki/Install)
 
 ## [Hook Up](https://github.com/kovge/ShiftedLCD/wiki/Hook-Up)
 
