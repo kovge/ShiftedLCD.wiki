@@ -20,52 +20,6 @@ Download ZIP file from here to Import to Arduino IDE:
 
 https://github.com/kovge/ShiftedLCD/archive/master.zip
 
-Thanks Stan from 42bots.com for great, clean article and illustration.
-
-http://42bots.com/tutorials/arduino-controlled-lcd-using-a-shift-register-and-the-spi-library/
-
-![alt text][logo]
+## [Hook Up](https://github.com/kovge/ShiftedLCD/wiki/Hook-Up)
 
 [logo]: http://42bots.com/wp-content/uploads/2013/12/arduino-lcd-liquidcrystal-spi-connections-v3.png "Wiring"
-Components:
- * 10K Potentiometer
- * 470 Ohm Resistor
- * 74HC595 Shift register
- * Jumper cables
- * 1602 LCD Module
- * Your favorite Arduino 
-
-What Works
-
-* It seems we can use all LiquidCrystal commands
-* Hello World Example
-* Directly Hooked up with a shift register, pin configurations are completely up on you
-
-TODO
-
-[X] Simple breadboard illustration (fritzing) thanks to Stan
-
-[X] Arduino IDE 1.6 modern structure
-
-[ ] Bug Fixes
-
-
-== License ==
-
-Copyright (C) 2006-2008 Hans-Christoph Steiner. All rights reserved.
-
-Copyright (c) 2010 Arduino LLC. All right reserved.
-
-This library is free software; you can redistribute it and/or
-modify it under the terms of the GNU Lesser General Public
-License as published by the Free Software Foundation; either
-version 2.1 of the License, or (at your option) any later version.
-
-This library is distributed in the hope that it will be useful,
-but WITHOUT ANY WARRANTY; without even the implied warranty of
-MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU
-Lesser General Public License for more details.
-
-You should have received a copy of the GNU Lesser General Public
-License along with this library; if not, write to the Free Software
-Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA
