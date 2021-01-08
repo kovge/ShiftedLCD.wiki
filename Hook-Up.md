@@ -32,12 +32,18 @@ Thanks for 42bots.com we have the following diagram to hook it up:
  * 74HC595 `6` -> `D6` LCD (data)
  * 74HC595 `7` -> `D7` LCD (data)
 
+***
+
  * `GND` -> `K` LCD (Kathode , background light)
  * `5V` -> `Resistor` -> `A` LCD (Anode , background light)
+
+***
 
  * Potmeter `Middle` -> `V0` LCD (contrast)
  * `GND` -> `downer side pin` of potmeter
  * `5V` -> `upper side pin` of potmeter
+
+***
 
  * `GND` -> `GND` LCD 
  * `5V` -> `VCC` LCD 
