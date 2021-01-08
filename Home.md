@@ -1,4 +1,4 @@
-# ShiftedLCD Library for Arduino
+# ShiftedLCD Library for Arduino 
 
 Allows communication via Shift registers with alphanumerical liquid crystal displays (LCDs). 
 This library works with LCD displays that are modified to use 595 Shift Register (in this case 74HC595) pin compatible. 
@@ -6,13 +6,13 @@ You can easily add Shift Register to your LCD. Please refer below link for pinou
 
 As this was the most modern coded LCD shift register library i found at this time on Github,
 I decuded to fork this project from omersiar to have a "native" shift register - LCD library. 
-I removed here the SPI support, as for me was more important to be free to configure arduino pins and using as less
-libraries as possible.
+I removed here the SPI library, as for me was more important to be free to configure arduino pins and using as less
+libraries as possible. The communication type remaind anyway SPI communication, just without all the features and tools, witch are in SPI library included.
 
 This version of the library is modified thatfor to be able to add LCD support to an existing arduino project,
 even if there are only a few pin (and resources) left.
 
-This librarly basicly "compatible" with the original fork in 1 LCD envirolment if no special SPI feature is in use.
+This librarly basicly "compatible" with the original fork in 1 LCD envirolment if no special SPI library supported feature is in use.
 
 This is SPI only library, parallel and other buses (I2C or 1Wire, etc) are not supported.
 
@@ -27,21 +27,19 @@ http://42bots.com/tutorials/arduino-controlled-lcd-using-a-shift-register-and-th
 ![alt text][logo]
 
 [logo]: http://42bots.com/wp-content/uploads/2013/12/arduino-lcd-liquidcrystal-spi-connections-v3.png "Wiring"
-
 Components:
-
  * 10K Potentiometer
  * 470 Ohm Resistor
  * 74HC595 Shift register
  * Jumper cables
  * 1602 LCD Module
- * Youf favorite Arduino
+ * Your favorite Arduino 
 
 What Works
 
 * It seems we can use all LiquidCrystal commands
 * Hello World Example
-* Directly Hooked up with a shift register, pin configurations is completely up on you
+* Directly Hooked up with a shift register, pin configurations are completely up on you
 
 TODO
 
