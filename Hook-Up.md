@@ -15,10 +15,10 @@ Thanks for 42bots.com we have the following diagram to hook it up:
 ## Example Hookup Between Arduino and 74HC595: 
  * `GND` -> 74HC595 `8`
  * `5V` -> 74HC595 `10`
- * Arduino `D13` -> clock pin/SH_CP of 74HC595 `11`
- * Arduino `D9` -> latch pin/ST_CP of 74HC595 `12`
+ * Arduino `D13` -> clock pin/SH_CP of 74HC595 `11` (You can chosse other Arduino pin if you need)
+ * Arduino `D9` -> latch pin/ST_CP of 74HC595 `12`  (You can chosse other Arduino pin if you need)
  * `GND` -> 74HC595 `13`
- * Arduino `D11` -> data pin/DS of 74HC595 `14`
+ * Arduino `D11` -> data pin/DS of 74HC595 `14`  (You can chosse other Arduino pin if you need)
  * `5V` -> 74HC595 `16`
  
 
