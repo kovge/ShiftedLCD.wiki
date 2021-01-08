@@ -22,4 +22,3 @@ https://github.com/kovge/ShiftedLCD/archive/master.zip
 
 ## [Hook Up](https://github.com/kovge/ShiftedLCD/wiki/Hook-Up)
 
-[logo]: http://42bots.com/wp-content/uploads/2013/12/arduino-lcd-liquidcrystal-spi-connections-v3.png "Wiring"
