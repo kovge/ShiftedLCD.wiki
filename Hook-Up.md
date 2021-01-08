@@ -7,9 +7,9 @@ Thanks for 42bots.com we have the following diagram to hook it up:
 ## Used Components:
  * 10K Potentiometer
  * 470 Ohm Resistor
- * 74HC595 Shift register. see pinout here [https://learn.adafruit.com/74hc595/pinouts](74hc595 pinouts)
+ * 74HC595 Shift register. see pinout here [74hc595 pinouts](https://learn.adafruit.com/74hc595/pinouts)
  * Jumper cables
- * 1602 LCD Module (HD44780 compatible LCD Module, pinout: [https://i.stack.imgur.com/stbEF.png](LCD Pinout)) 
+ * 1602 LCD Module. HD44780 compatible LCD Module, pinout: [LCD Pinout](https://i.stack.imgur.com/stbEF.png)
  * Your favorite Arduino 
 
 ## Example Hookup Between Arduino and 74HC595: 
