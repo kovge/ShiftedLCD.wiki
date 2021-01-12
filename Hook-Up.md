@@ -50,7 +50,7 @@ Thanks for 42bots.com we have the following diagram to hook it up:
  * `GND` -> `GND` LCD 
  * `5V` -> `VCC` LCD 
 
-## Alternative Hookup between an upside down flipped 74HC595 and LCD Display:
+## Alternative hookup between 74HC595 and 180° rotated LCD Display:
 
  * 74HC595 (QH) `7` -> `RS` LCD
  * `GND` -> `RW` LCD ( we set it LOW, we just want to send data to lcd)
